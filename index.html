@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blog Project</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Italiana&family=Italianno&family=Roboto:ital,wght@0,100..900;1,100..900&family=Work+Sans:ital,wght@0,500;1,500&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="styles/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+    integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+  <header id="blog-header">
+    <figure class="logo-figure">
+      <i class="fab fa-autoprefixer logo"></i>
+    </figure>
+    <!--javascript taggle add-->
+    <button id="themeToggle">Toggle Theme</button>
+
+    <nav aria-level="Main Menu">
+      <ul role="menubar" aria-label="Main Menu">
+        <li role="none">
+          <a href="#blog-banner-section" class="nav-link" role="menuitem">Home</a>
+        </li>
+        <li role="none">
+          <a href="#blog-about" class="nav-link" role="menuitem">About</a>
+        </li>
+        <li role="none">
+          <a href="#archives" class="nav-link" role="menuitem">Archives</a>
+        </li>
+        <li role="none">
+          <a href="#blog-posts" class="nav-link" role="menuitem">Blog Posts</a>
+        </li>
+        <li role="none">
+          <a href="#contact-section" class="nav-link" role="menuitem">Contact</a>
+        </li>
+      </ul>
+
+
+    </nav>
+
+  </header>
+  <main>
+    <section id="blog-banner-section">
+      <article>
+        <h1 class="banner-heading">Web Devolopment</h1>
+        <p class="banner-description text-justify">Web development is the process of creating websites. It includes
+          designing, coding, and maintaining websites.Frontend uses HTML, CSS, and JavaScript to build what users see.
+          Backend handles servers and databases using
+          PHP, Python, or Node.js.Learning web development helps you build interactive websites and opens career
+          opportunities in tech..</p>
+      </article>
+      <aside><img src="radowan-nakif-rehan-cYyqhdbJ9TI-unsplash.jpg" alt="cover photo" class="banner-image"></aside>
+    </section>
+    <!-- banner section ends here-->
+    <!--About me section starts here-->
+    <section id="blog-about" class="section-center">
+      <h2 class="section-heading text-white">About me</h2>
+      <div class="card-container">
+        <div class="card">
+          <h3 class="card-header">Skill</h3>
+          <p class="card-description">I have learned HTML, CSS, and JavaScript for building the frontend. For backend, I
+            know PHP and Node.js, and I can work with databases like MySQL. I also understand responsive design, basic
+            debugging, and problem-solving to create functional and user-friendly websites.</p>
+          <button type="submit" class="card-btn btn">Read more</button>
+        </div>
+        <div class="card">
+          <h3 class="card-header">Education</h3>
+          <p class="card-description">I have studied web development through structured courses and hands-on practice.
+            Education gives me the foundation to understand web technologies, programming logic, and the ability to
+            develop real-world applications. Continuous learning ensures I stay updated with the latest trends.</p>
+          <button type="submit" class="card-btn btn">Read more</button>
+        </div>
+        <div class="card">
+          <h3 class="card-header">Projects</h3>
+          <p class="card-description">I have completed small projects and personal websites that showcase my skills.
+            Working on projects helps me apply what I’ve learned, improve my coding efficiency, and build a strong
+            portfolio that demonstrates my abilities to potential clients or employers.</p>
+          <button type="submit" class="card-btn btn">Read more</button>
+        </div>
+
+
+
+      </div>
+
+
+</section>
+
+    </section>
+    <!-- aboutme ends here-->
+    <!--archives start here-->
+    <section id="archives">
+      <h2 class="section-heading">Archives</h2>
+      <div class="archives-container">
+        <ul class="archives-container-lists">
+          <li class="archives-container-list">
+            <img src="mockup-free-FjvyNXGVdo0-unsplash.jpg" alt="image1" class="archives-img">
+          </li>
+          <li class="archives-container-list">
+            <img src="boliviainteligente-xQxrIO-VCSo-unsplash (1).jpg" alt="image1" class="archives-img">
+          </li>
+          <li>
+            <img src="kirill-martynov-xZoNX2slteU-unsplash.jpg" alt="image1" class="archives-img">
+          </li>
+          <li class="archives-container-list">
+            <img src="dlxmedia-hu-E7jfs2h4zLU-unsplash.jpg" alt="image1" class="archives-img">
+          </li>
+          <li class="archives-container-list">
+            <img src="radowan-nakif-rehan-cYyqhdbJ9TI-unsplash.jpg" alt="images" class="archives-img" />
+
+          </li>
+        </ul>
+      </div>
+    </section>
+    <!--archives end here-->
+    <!--blog post starts here-->
+    <section id="blog-posts" class="section-center">
+      <h2 class="section-heading blog-posts-heading">Blog Post</h2>
+      <div class="blog-post">
+        <aside class="blog-post-aside">
+
+          <img src="blog.jpg" alt="images" class="aside-img" />
+
+
+        </aside>
+        <article class="blog-content">
+          <h2 class="blog-heading">Blog 1</h2>
+          <h3 class="blog-sub-heading">Web Development Basics</h3>
+          <p class="blog-description">Learn to build responsive and interactive websites using HTML, CSS, and
+            JavaScript. Understand how users interact with websites and create smooth, user-friendly experiences. Stay
+            updated with new frameworks and techniques to make modern websites..</p>
+          <button type="submit" class="btn blog-btn">Learn More</button>
+
+
+        </article>
+
+
+      </div>
+      <div class="blog-post">
+        <aside class="blog-post-aside">
+
+          <img src="blog2.jpg" alt="images" class="aside-img" />
+
+
+        </aside>
+        <article class="blog-content">
+          <h2 class="blog-heading">Blog 2</h2>
+
+          <h3 class="blog-sub-heading">Backend Development & Databases</h3>
+          <p class="blog-description">Manage servers, databases, and application logic using Node.js, PHP, or Python.
+            Ensure security, performance, and scalability for web applications. Learn to work with MySQL, PostgreSQL, or
+            MongoDB for efficient data handling.</p>
+          <button type="submit" class="btn blog-btn">Learn More</button>
+
+
+        </article>
+
+
+      </div>
+      <div class="blog-post">
+        <aside class="blog-post-aside">
+
+          <img src="blog3.jpg" alt="images" class="aside-img" />
+
+
+        </aside>
+        <article class="blog-content">
+          <h2 class="blog-heading">Blog 3</h2>
+          <h3 class="blog-sub-heading">Projects & Portfolio Building</h3>
+          <p class="blog-description">Apply your skills through real projects and build a strong portfolio. Showcase
+            your work, gain experience, and connect with potential clients or employers. Contributing to open-source
+            projects can also improve teamwork and coding skills.</p>
+          <button type="submit" class="btn blog-btn">Learn More</button>
+
+        </article>
+      </div>
+    </section>
+    <!--blog ends here-->
+    <!--contact starts here-->
+
+    <section id="contact-section" class="section-center">
+      <h2 class="section-heading blog-posts-heading text-white">Contact Me</h2>
+      <form action="" id="contact-form">
+        <div class=form-control>
+          <label for="name">Name</label>
+          <input type="text" id="name" required autocomplete="name" />
+        </div>
+        <div class=form-control>
+          <label for="name">Email</label>
+          <input type="text" id="name" required autocomplete="name" />
+        </div>
+        <div class=form-control>
+          <label for="name">Message</label>
+          <textarea name="message" id="message"></textarea>
+        </div>
+        <div class="form-control form-btn-field">
+          <button type="submit" class="btn contact-btn">submit</button>
+        </div>
+      </form>
+    </section>
+    <!--contact ends here-->
+  </main>
+  <!--footer starts here-->
+  <footer>
+    <p class="copyright-text">Copyright &copy; by Sanjida Israt Suchona.All rights reserved.</p>
+    <p id="clock"></p>
+    <nav aria-level="Footer Menu">
+      <ul role="menubar2" id="menubar2" aria-label="Footer Menu">
+        <li role="none">
+          <a href="https://www.facebook.com/sporshia.shayra" target="_blank" class="nav-link" role="menuitem">
+          <i class="fab fa-facebook footer-icon"></i>
+          </a>
+        </li>
+        <li role="none">
+          <a href="https://www.youtube.com/watch?v=3VcmZ3anN1I&list=PLNMnAEqLBwmqKGMJOtVcvGE-QrAte_95q" target="_blank"
+            class="nav-link" role="menuitem">
+          <i class="fab fa-youtube footer-icon"></i>
+          </a>
+        </li>
+        <li role="none">
+          <a href="https://github.com/sanjidaisrat" target="_blank" class="nav-link" role="menuitem">
+          <i class="fab fa-github footer-icon"></i>
+          </a>
+        </li>
+        <li role="none">
+          <a href="https://www.linkedin.com/login" target="_blank" class="nav-link" role="menuitem">
+          <i class="fab fa-linkedin footer-icon"></i>
+          </a>
+        </li>
+
+      </ul>
+    
+    </nav>
+  
+  </footer>
+  <script>
+    setInterval(() => {
+      document.getElementById("clock").textContent =
+        new Date().toLocaleTimeString();
+    }, 1000);
+  </script>
+  <script>
+    const toggle = document.getElementById("themeToggle");
+    toggle.addEventListener("click", () => {
+      document.body.classList.toggle("dark-mode");
+    });
+  </script>
+
+
+</body>
+
+</html>
